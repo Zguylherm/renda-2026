@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <meta name="description" content="Renda Online - catálogo de eBooks digitais para quem quer aprender, crescer e começar do zero." />
+  <meta name="theme-color" content="#050914" />
+
+  <title>Renda Online | Catálogo de eBooks</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="background-glow"></div>
+
+  <header class="topbar">
+    <div class="container nav" id="nav">
+      <a class="brand" href="#inicio" aria-label="Início">
+        <span class="brand-mark">R</span>
+        <span>Renda Online</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Menu principal">
+        <a href="#ebooks">Cursos</a>
+        <a href="#beneficios">Benefícios</a>
+        <a href="#pagamentos">Pagamentos</a>
+        <a href="#faq">Dúvidas</a>
+      </nav>
+
+      <a class="nav-cta" href="#ebooks">Ver catálogo</a>
+
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="pulse"></span>
+            Catálogo de produtos digitais
+          </div>
+
+          <h1>
+            Cursos digitais para quem quer
+            <span class="grad">começar do zero</span>.
+          </h1>
+
+          <p>
+            Uma vitrine moderna e profissional para divulgar vários cursos, guias e materiais digitais.
+            O cliente escolhe o produto e segue direto para o pagamento pela Kiwify.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#ebooks">Explorar cursos</a>
+            <a class="btn btn-secondary" href="#pagamentos">Ver pagamentos</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat glass">
+              <strong>Digital</strong>
+              <span>Entrega simples por plataforma ou link.</span>
+            </div>
+
+            <div class="stat glass">
+              <strong>Do zero</strong>
+              <span>Conteúdo para iniciantes aprenderem rápido.</span>
+            </div>
+
+            <div class="stat glass">
+              <strong>Kiwify</strong>
+              <span>Pagamento seguro direto no checkout.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-ring hero-ring-1"></div>
+          <div class="hero-ring hero-ring-2"></div>
+
+          <div class="ebook-mockup">
+            <div class="ebook-cover">
+              <div>
+                <span class="cover-kicker">GUIA DIGITAL 2026</span>
+                <h2>20 formas de <span>ganhar dinheiro</span></h2>
+              </div>
+
+              <div class="cover-grid">
+                <div>
+                  <b>Renda extra</b>
+                  <small>Ideias práticas</small>
+                </div>
+                <div>
+                  <b>Ferramentas</b>
+                  <small>Apps úteis</small>
+                </div>
+                <div>
+                  <b>Passo a passo</b>
+                  <small>Simples de seguir</small>
+                </div>
+                <div>
+                  <b>Motivação</b>
+                  <small>Para agir</small>
+                </div>
+              </div>
+
+              <div class="cover-footer">
+                <span>Renda Online</span>
+                <span>PDF</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ebooks">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Catálogo</div>
+            <h2>Escolha um curso.</h2>
+          </div>
+          <p>
+            Cada botão pode ter um link diferente da Kiwify. Você coloca a URL de pagamento de cada card no arquivo <b>script.js</b>.
+          </p>
+        </div>
+
+        <div class="filters" id="filters">
+          <button class="filter-btn active" data-filter="all" type="button">Todos</button>
+          <button class="filter-btn" data-filter="dinheiro" type="button">Renda extra</button>
+          <button class="filter-btn" data-filter="ia" type="button">IA</button>
+          <button class="filter-btn" data-filter="negocios" type="button">Negócios</button>
+          <button class="filter-btn" data-filter="desenvolvimento" type="button">Desenvolvimento</button>
+        </div>
+
+        <div class="products" id="products">
+          <article class="product-card" data-category="dinheiro">
+            <div class="product-image">
+              <span class="tag">Mais procurado</span>
+              <div class="book-small theme-money">
+                <b>20 Formas de Ganhar Dinheiro</b>
+                <span>Internet • 2026</span>
+              </div>
+            </div>
+
+            <div class="product-body">
+              <h3>20 Formas de Ganhar Dinheiro na Internet em 2026</h3>
+              <p>Guia para começar do zero com ideias de renda extra e ferramentas digitais.</p>
+
+              <div class="product-meta">
+                <span class="price">R$ 19,90</span>
+                <span class="level">Iniciante</span>
+              </div>
+
+              <div class="product-actions">
+                <button class="click-btn" data-product="ebook-renda-2026" type="button">Comprar agora</button>
+                <button class="ghost-btn" type="button" aria-label="Salvar produto">♡</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="ia">
+            <div class="product-image">
+              <span class="tag">Novo</span>
+              <div class="book-small theme-ai">
+                <b>IA para Começar do Zero</b>
+                <span>Ferramentas • Prompts</span>
+              </div>
+            </div>
+
+            <div class="product-body">
+              <h3>IA para Iniciantes: Como Usar no Dia a Dia</h3>
+              <p>Aprenda formas simples de usar IA para estudar, criar conteúdo e organizar ideias.</p>
+
+              <div class="product-meta">
+                <span class="price">R$ 14,90</span>
+                <span class="level">Iniciante</span>
+              </div>
+
+              <div class="product-actions">
+                <button class="click-btn" data-product="ebook-ia-iniciantes" type="button">Comprar agora</button>
+                <button class="ghost-btn" type="button" aria-label="Salvar produto">♡</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="desenvolvimento">
+            <div class="product-image">
+              <span class="tag">Prático</span>
+              <div class="book-small theme-focus">
+                <b>Foco, Disciplina e Resultado</b>
+                <span>Rotina • Mentalidade</span>
+              </div>
+            </div>
+
+            <div class="product-body">
+              <h3>Foco e Disciplina para Construir Resultado</h3>
+              <p>Material direto para parar de procrastinar e criar uma rotina mais forte.</p>
+
+              <div class="product-meta">
+                <span class="price">R$ 12,90</span>
+                <span class="level">Mentalidade</span>
+              </div>
+
+              <div class="product-actions">
+                <button class="click-btn" data-product="ebook-foco-disciplina" type="button">Comprar agora</button>
+                <button class="ghost-btn" type="button" aria-label="Salvar produto">♡</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="negocios">
+            <div class="product-image">
+              <span class="tag">Vendas</span>
+              <div class="book-small theme-sales">
+                <b>Primeira Venda Online</b>
+                <span>Oferta • Cliente</span>
+              </div>
+            </div>
+
+            <div class="product-body">
+              <h3>Como Fazer Sua Primeira Venda Online</h3>
+              <p>Entenda oferta, página, confiança, divulgação e como transformar clique em cliente.</p>
+
+              <div class="product-meta">
+                <span class="price">R$ 17,90</span>
+                <span class="level">Vendas</span>
+              </div>
+
+              <div class="product-actions">
+                <button class="click-btn" data-product="ebook-primeira-venda" type="button">Comprar agora</button>
+                <button class="ghost-btn" type="button" aria-label="Salvar produto">♡</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="negocios">
+            <div class="product-image">
+              <span class="tag">Empreender</span>
+              <div class="book-small theme-web">
+                <b>Negócio Digital Simples</b>
+                <span>Ideia • Estrutura</span>
+              </div>
+            </div>
+
+            <div class="product-body">
+              <h3>Como Criar um Pequeno Negócio Digital</h3>
+              <p>Organize ideia, produto, público e divulgação sem estrutura grande.</p>
+
+              <div class="product-meta">
+                <span class="price">R$ 22,90</span>
+                <span class="level">Negócios</span>
+              </div>
+
+              <div class="product-actions">
+                <button class="click-btn" data-product="ebook-negocio-digital" type="button">Comprar agora</button>
+                <button class="ghost-btn" type="button" aria-label="Salvar produto">♡</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="desenvolvimento">
+            <div class="product-image">
+              <span class="tag">Social</span>
+              <div class="book-small theme-social">
+                <b>Conteúdo que Chama Atenção</b>
+                <span>Posts • Ideias</span>
+              </div>
+            </div>
+
+            <div class="product-body">
+              <h3>Ideias de Conteúdo para Redes Sociais</h3>
+              <p>Modelos de posts, temas e estruturas para atrair atenção e gerar interesse.</p>
+
+              <div class="product-meta">
+                <span class="price">R$ 11,90</span>
+                <span class="level">Conteúdo</span>
+              </div>
+
+              <div class="product-actions">
+                <button class="click-btn" data-product="ebook-conteudo-social" type="button">Comprar agora</button>
+                <button class="ghost-btn" type="button" aria-label="Salvar produto">♡</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="beneficios">
+      <div class="container features-grid">
+        <div class="feature-main glass">
+          <div class="eyebrow">Por que comprar?</div>
+          <h2>Conteúdo simples, direto e com visual profissional.</h2>
+          <p>
+            A proposta é entregar materiais digitais fáceis de entender, com temas úteis para quem quer aprender e agir.
+          </p>
+
+          <ul class="feature-list">
+            <li>Materiais organizados para iniciantes.</li>
+            <li>Guias objetivos, sem linguagem complicada.</li>
+            <li>Produtos digitais com preço acessível.</li>
+            <li>Catálogo preparado para receber novos cursos.</li>
+          </ul>
+        </div>
+
+        <div class="feature-cards">
+          <div class="feature-card glass">
+            <div class="feature-icon">⚡</div>
+            <h3>Aprendizado rápido</h3>
+            <p>Conteúdos feitos para a pessoa entender e aplicar sem enrolação.</p>
+          </div>
+
+          <div class="feature-card glass">
+            <div class="feature-icon">🛡️</div>
+            <h3>Compra segura</h3>
+            <p>O botão pode ir direto para o checkout da Kiwify.</p>
+          </div>
+
+          <div class="feature-card glass">
+            <div class="feature-icon">📱</div>
+            <h3>Acesso digital</h3>
+            <p>O cliente pode acessar pelo celular, computador ou tablet.</p>
+          </div>
+
+          <div class="feature-card glass">
+            <div class="feature-icon">🚀</div>
+            <h3>Novos guias</h3>
+            <p>O catálogo já está preparado para receber vários produtos novos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pagamentos">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Formas de pagamento</div>
+            <h2>Pague do jeito que preferir.</h2>
+          </div>
+          <p>
+            Na Kiwify você pode configurar as formas de pagamento disponíveis no checkout do produto.
+          </p>
+        </div>
+
+        <div class="payments-grid">
+          <div class="payment-card glass">
+            <span class="payment-icon pix">
+              <span class="pix-shape"></span>
+            </span>
+            <h3>Pix</h3>
+            <p>Aprovação rápida e ideal para pagamento no Brasil.</p>
+          </div>
+
+          <div class="payment-card glass">
+            <span class="payment-icon boleto">
+              <span class="barcode">
+                <i></i><i></i><i></i><i></i><i></i>
+              </span>
+            </span>
+            <h3>Boleto</h3>
+            <p>Opção tradicional para quem prefere pagar sem cartão.</p>
+          </div>
+
+          <div class="payment-card glass">
+            <span class="payment-icon visa">
+              <span class="card-text">VISA</span>
+            </span>
+            <h3>Visa</h3>
+            <p>Pagamento via cartão de crédito ou débito.</p>
+          </div>
+
+          <div class="payment-card glass">
+            <span class="payment-icon mastercard">
+              <span class="mc mc-1"></span>
+              <span class="mc mc-2"></span>
+            </span>
+            <h3>Mastercard</h3>
+            <p>Cartões aceitos conforme a configuração da plataforma.</p>
+          </div>
+
+          <div class="payment-card glass">
+            <span class="payment-icon cartao">
+              <span class="mini-card">
+                <b></b>
+                <i></i>
+              </span>
+            </span>
+            <h3>Cartão</h3>
+            <p>Possibilidade de parcelamento dependendo do checkout.</p>
+          </div>
+
+          <div class="payment-card glass">
+            <span class="payment-icon seguro">
+              <span class="shield-lock">
+                <i class="shield"></i>
+                <i class="lock"></i>
+              </span>
+            </span>
+            <h3>Seguro</h3>
+            <p>Use links oficiais da Kiwify para proteger o cliente.</p>
+          </div>
+        </div>
+
+        <div class="payment-alert">
+          <strong>Como usar:</strong>
+          <span>Abra o arquivo <b>script.js</b> e troque os links que estão em <b>checkoutLinks</b> pelos links reais da Kiwify.</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container faq">
+        <div class="faq-intro">
+          <div class="eyebrow">Dúvidas frequentes</div>
+          <h2>Antes do cliente comprar.</h2>
+          <p>Respostas rápidas para deixar a página mais confiável.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item glass open">
+            <button class="faq-question" type="button">
+              <span>O produto é físico ou digital?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>É um produto digital. O cliente acessa pelo celular, computador ou tablet, dependendo da entrega configurada na Kiwify.</p>
+            </div>
+          </div>
+
+          <div class="faq-item glass">
+            <button class="faq-question" type="button">
+              <span>Posso colocar vários cursos?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Sim. O layout foi feito para funcionar como catálogo. Você pode duplicar cards e adicionar novos produtos.</p>
+            </div>
+          </div>
+
+          <div class="faq-item glass">
+            <button class="faq-question" type="button">
+              <span>O botão já vai para pagamento?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Sim, depois que você colocar o link real da Kiwify no arquivo script.js.</p>
+            </div>
+          </div>
+
+          <div class="faq-item glass">
+            <button class="faq-question" type="button">
+              <span>Aceita Pix, boleto e cartão?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>O site mostra essas opções. Para funcionar de verdade, configure Pix, boleto e cartão na Kiwify.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <a class="brand" href="#inicio">
+        <span class="brand-mark">R</span>
+        <span>Renda Online</span>
+      </a>
+
+      <p>© 2026 Renda Online. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast">
+    <strong>Link não configurado</strong>
+    <span id="toastText">Coloque o link real da Kiwify no script.js.</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
